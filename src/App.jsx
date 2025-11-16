@@ -1,7 +1,7 @@
 import React from 'react'
-
+import AppRouter from './router';
 const App = () => {
-  return <div className="bg-black text-white text-5xl" >Hello World</div>;
+  return <AppRouter />;
 }
 
 export default App
